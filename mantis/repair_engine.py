@@ -2,7 +2,7 @@
 Classical ATR Repair Engine (Baseline RQ1)
 ==========================================
 Implements the single-loop "Repair-and-Rerun" baseline evaluated across
-Gemini 1.5 Pro, Claude 3.5 Sonnet, GPT-4o, and Llama 3.1 prior to MANTIS
+Gemini 1.5 Pro, Claude 3.5 Sonnet, GPT-4o, and Llama 3.1 prior to MAFAT
 semantic validation and escalation filtering.
 """
 

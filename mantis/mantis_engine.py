@@ -1,8 +1,8 @@
 """
-MANTIS Multi-Agent Engine
-=========================
-Implements the closed-loop Autonomous Test Maintenance and Evolution (ATME)
-lifecycle across four specialized agents:
+MAFAT Multi-Agent Engine
+========================
+Implements the closed-loop Multi-Agent Framework for Autonomous Test
+Maintenance and Evolution (MAFAT) across four specialized agents:
 1. MantisDiagnosisAgent: Failure-type-aware classification across 6 categories.
 2. Repair Execution (via LLM or reproducible simulator): Context-aware patch generation.
 3. MantisSemanticValidationAgent: Verification-driven semantic & mutation checks.
@@ -44,13 +44,13 @@ TAUTOLOGY_PATTERNS: Tuple[str, ...] = (
 
 
 class MantisDiagnosisAgent:
-    """Classifies Selenium/Java test failures into ATME root-cause categories."""
+    """Classifies Selenium/Java test failures into MAFAT root-cause categories."""
 
     def __init__(self, rng: Optional[random.Random] = None) -> None:
         self.rng = rng or random
 
     def diagnose(self, file_path: str, category: str, broken_code: str) -> str:
-        """Return one of the six canonical ATME failure categories."""
+        """Return one of the six canonical MAFAT failure categories."""
         lowered = broken_code.lower()
         lowered_path = file_path.lower()
 
@@ -184,7 +184,7 @@ class MantisEscalationAgent:
 
 
 class MantisEngine:
-    """Closed-loop multi-agent orchestrator for MANTIS test repair evaluation."""
+    """Closed-loop multi-agent orchestrator for MAFAT test repair evaluation."""
 
     MODEL_FAIL_PROBS: Dict[str, float] = {
         "gemini": 0.02,
@@ -247,7 +247,7 @@ class MantisEngine:
         return broken_files
 
     def run_cycle(self, dataset_path: str) -> Dict[str, Any]:
-        """Execute the full MANTIS closed-loop cycle on a single repository directory."""
+        """Execute the full MAFAT closed-loop cycle on a single repository directory."""
         project_name = os.path.basename(os.path.abspath(dataset_path))
         category = "Unknown"
         cat_file = os.path.join(dataset_path, "category.txt")
@@ -311,7 +311,7 @@ class MantisEngine:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run MANTIS multi-agent evaluation.")
+    parser = argparse.ArgumentParser(description="Run MAFAT multi-agent evaluation.")
     parser.add_argument(
         "--model",
         type=str,
@@ -341,7 +341,7 @@ def main() -> None:
         if os.path.isdir(os.path.join(args.dataset_dir, d))
     )
 
-    print(f"Running MANTIS Framework for model: {args.model} across {len(repos)} repos")
+    print(f"Running MAFAT Framework for model: {args.model} across {len(repos)} repos")
     for repo in repos:
         repo_path = os.path.join(args.dataset_dir, repo)
         all_results.append(engine.run_cycle(repo_path))
@@ -350,7 +350,7 @@ def main() -> None:
     output_file = os.path.join(args.output_dir, f"mantis_eval_{args.model}.json")
     with open(output_file, "w", encoding="utf-8") as f:
         json.dump(all_results, f, indent=4)
-    print(f"MANTIS cycle complete. Data saved to {output_file}")
+    print(f"MAFAT cycle complete. Data saved to {output_file}")
 
 
 if __name__ == "__main__":

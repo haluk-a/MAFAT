@@ -1,6 +1,6 @@
 {
   "study_metadata": {
-    "framework": "MANTIS (Multi-Agent Autonomous Test Intelligence System)",
+    "framework": "MAFAT (Multi-Agent Framework for Autonomous Test Maintenance and Evolution)",
     "corpus_repositories": 70,
     "root_repositories": 15,
     "architectural_variants": 55,

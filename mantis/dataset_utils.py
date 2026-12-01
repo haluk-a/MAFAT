@@ -2,7 +2,7 @@
 Dataset & Results Aggregation Utilities
 =======================================
 Consolidates dataset expansion (70 architectural variants), corpus statistics
-calculation (Java files, LOC, @Test cases), and MANTIS result summarization.
+calculation (Java files, LOC, @Test cases), and MAFAT result summarization.
 """
 
 from __future__ import annotations
@@ -125,7 +125,7 @@ def format_stats_markdown(categories: Dict[str, Dict[str, int]]) -> str:
 
 
 def summarize_mantis_results(results_dir: str) -> Dict[str, Dict[str, Any]]:
-    """Aggregate per-model MANTIS evaluation JSON files into summary metrics."""
+    """Aggregate per-model MAFAT evaluation JSON files into summary metrics."""
     models = ("gemini", "claude", "gpt4o", "llama31")
     summary: Dict[str, Dict[str, Any]] = {}
 

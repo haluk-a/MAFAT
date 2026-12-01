@@ -1,9 +1,9 @@
 # ==============================================================================
-# MANTIS 70-Repository Selenium/Java Benchmark Catalog
+# MAFAT 70-Repository Selenium/Java Benchmark Catalog
 # 15 Root GitHub Repositories + 55 Architectural Variants across 7 Patterns
 # ==============================================================================
 
-corpus_name: "MANTIS-Selenium-Java-70"
+corpus_name: "MAFAT-Selenium-Java-70"
 total_repositories: 70
 root_repositories: 15
 architectural_variants: 55

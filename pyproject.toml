@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mantis-atr-experiment"
+name = "mafat-atr-experiment"
 version = "1.0.0"
-description = "ACM/IEEE Replication Package for MANTIS: Multi-Agent Autonomous Test Intelligence System across 70 Selenium/Java Repositories"
+description = "ACM/IEEE Replication Package for MAFAT: Multi-Agent Framework for Autonomous Test Maintenance and Evolution across 70 Selenium/Java Repositories"
 readme = "README.md"
 authors = [
     { name = "Haluk Altunel", email = "altunel@bilkent.edu.tr" }

@@ -187,7 +187,7 @@ def build_sqlite_database(
             ),
         )
 
-    # 2. Insert 280 MANTIS evaluation records (70 repos x 4 models)
+    # 2. Insert 280 MAFAT evaluation records (70 repos x 4 models)
     models = empirical["study_metadata"]["models"]
     active_by_model = empirical["mantis_active_failures"]
     eval_rows = 0
@@ -397,7 +397,7 @@ def create_zip_archive(
 def main() -> None:
     package_root = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser(
-        description="Build MANTIS SQLite database, CSV summaries, and ZIP replication archive."
+        description="Build MAFAT SQLite database, CSV summaries, and ZIP replication archive."
     )
     parser.add_argument(
         "--dataset-dir",
@@ -439,7 +439,7 @@ def main() -> None:
     print(f"Table row counts: {counts}")
 
     if args.zip:
-        zip_out = package_root.parent / "mantis-experiment-package.zip"
+        zip_out = package_root.parent / "mafat-experiment-package.zip"
         inc_ds = Path(args.include_dataset_dir) if args.include_dataset_dir else None
         create_zip_archive(package_root=package_root, zip_path=zip_out, include_dataset_dir=inc_ds)
         print(f"Created ZIP archive at: {zip_out}")

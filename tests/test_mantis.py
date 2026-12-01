@@ -1,8 +1,8 @@
 """
-Pytest Verification Suite for MANTIS Reproducibility Package
-============================================================
+Pytest Verification Suite for MAFAT Reproducibility Package
+===========================================================
 Verifies the 70-repository YAML catalog, consolidated empirical JSON records,
-MANTIS closed-loop multi-agent logic (Diagnosis, Semantic Validation, Escalation),
+MAFAT closed-loop multi-agent logic (Diagnosis, Semantic Validation, Escalation),
 failure injection, RQ3 static security auditing, prompt templates, and SQLite builder.
 """
 
@@ -111,10 +111,10 @@ def test_mantis_empirical_metrics_reproducibility():
 
 
 # ----------------------------------------------------------------------
-# 2. MANTIS MULTI-AGENT LOGIC TESTS
+# 2. MAFAT MULTI-AGENT LOGIC TESTS
 # ----------------------------------------------------------------------
 def test_diagnosis_agent_failure_categories():
-    """Verify MantisDiagnosisAgent classifies all 6 ATME failure categories."""
+    """Verify MantisDiagnosisAgent classifies all 6 MAFAT failure categories."""
     import random
 
     agent = MantisDiagnosisAgent(rng=random.Random(42))
@@ -308,7 +308,7 @@ def test_prompt_template_and_sqlite_builder_integrity(tmp_path):
     with open(prompt_path, "r", encoding="utf-8") as f:
         prompt_cfg = json.load(f)
 
-    assert prompt_cfg["framework"] == "MANTIS"
+    assert prompt_cfg["framework"] == "MAFAT"
     assert len(prompt_cfg["examples"]) == 3
     required = set(prompt_cfg["output_schema"]["required"])
     assert {"repaired_code", "diagnosis_category", "confidence", "risk_flags"}.issubset(

@@ -1,7 +1,7 @@
-# MANTIS Experimental Evaluation Report Template
+# MAFAT Experimental Evaluation Report Template
 
 ## 1. Study Metadata
-- **Framework**: MANTIS (Multi-Agent Autonomous Test Intelligence System)
+- **Framework**: MAFAT (Multi-Agent Framework for Autonomous Test Maintenance and Evolution)
 - **Evaluated LLMs**: Gemini 1.5 Pro, Claude 3.5 Sonnet, GPT-4o, Llama 3.1
 - **Corpus Scale**: 70 Selenium/Java Repositories (15 Root Projects + 55 Architectural Variants)
 - **Architectural Taxonomy**: Core POM, Modern Selenium 4, BDD, Data-Driven, Enterprise, Fluent/Builder, Hybrid/Legacy
@@ -22,7 +22,7 @@
 
 ---
 
-## 3. RQ1 & RQ2: Repair Effectiveness vs. MANTIS Semantic Validation
+## 3. RQ1 & RQ2: Repair Effectiveness vs. MAFAT Semantic Validation
 | Model | Diagnosed Failures | Syntactic Pass Rate | Semantic Rejection Rate | Fully Autonomous Success | Primary Failure / Rejection Cause |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | Gemini 1.5 Pro | - | - | - | - | - |

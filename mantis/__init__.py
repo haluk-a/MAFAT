@@ -1,8 +1,8 @@
 """
-MANTIS: Multi-Agent Autonomous Test Intelligence System
-=======================================================
-Core package implementing the closed-loop Autonomous Test Maintenance and
-Evolution (ATME) framework for Selenium/Java test suites.
+MAFAT: Multi-Agent Framework for Autonomous Test Maintenance and Evolution
+==========================================================================
+Core package implementing the closed-loop multi-agent test repair and
+evolution lifecycle for Selenium/Java test suites.
 """
 
 from mantis.mantis_engine import (

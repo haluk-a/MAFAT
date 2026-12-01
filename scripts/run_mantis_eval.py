@@ -1,7 +1,7 @@
 """
-Automated Multi-LLM Runner for MANTIS Evaluation
-================================================
-Executes the closed-loop MANTIS pipeline across Gemini 1.5 Pro, Claude 3.5 Sonnet,
+Automated Multi-LLM Runner for MAFAT Evaluation
+===============================================
+Executes the closed-loop MAFAT pipeline across Gemini 1.5 Pro, Claude 3.5 Sonnet,
 GPT-4o, and Llama 3.1 on a target Selenium/Java repository corpus.
 """
 
@@ -37,7 +37,7 @@ def resolve_default_dataset_dir() -> str:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run MANTIS evaluation across 4 LLMs.")
+    parser = argparse.ArgumentParser(description="Run MAFAT evaluation across 4 LLMs.")
     parser.add_argument(
         "--dataset-dir",
         type=str,
@@ -80,7 +80,7 @@ def main() -> None:
 
     os.makedirs(args.output_dir, exist_ok=True)
     for model in args.models:
-        print(f"\n--- Running MANTIS Evaluation for {model} ({len(repos)} repos) ---")
+        print(f"\n--- Running MAFAT Evaluation for {model} ({len(repos)} repos) ---")
         engine = MantisEngine(
             model=model,
             seed=args.seed,
@@ -95,7 +95,7 @@ def main() -> None:
         print(f"Saved: {out_path}")
 
     summary = summarize_mantis_results(args.output_dir)
-    print("\n=== MANTIS Evaluation Summary ===")
+    print("\n=== MAFAT Evaluation Summary ===")
     for model, metrics in summary.items():
         outcomes = metrics["outcomes"]
         print(

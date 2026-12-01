@@ -1,6 +1,6 @@
-# MANTIS Replication Package: Multi-Agent Autonomous Test Maintenance Across 70 Selenium/Java Repositories
+# MAFAT Replication Package: Multi-Agent Framework for Autonomous Test Maintenance Across 70 Selenium/Java Repositories
 
-**MANTIS (Multi-Agent Autonomous Test Intelligence System)** & **ATME (Autonomous Test Maintenance and Evolution)**
+**MAFAT (Multi-Agent Framework for Autonomous Test Maintenance and Evolution)**
 
 This replication package provides the executable source code, failure-injection utilities, SAST security auditors, prompt templates, 70-repository benchmark catalog, empirical evaluation logs, and automated verification suite to reproduce the findings of the study on **LLM-Based Automated Test Repair (ATR)** and **Agent-Based Test Maintenance**.
 
@@ -16,9 +16,9 @@ Organized according to ACM/IEEE software engineering reproducibility standards:
 ├── README.md                          # Installation, verification guide, and empirical summary (this file).
 ├── pyproject.toml                     # Python package metadata and Pytest configuration.
 │
-├── mantis/                            # Core MANTIS & classical ATR implementation package.
+├── mantis/                            # Core MAFAT & classical ATR Python implementation package.
 │   ├── __init__.py
-│   ├── mantis_engine.py               # Closed-loop 4-agent MANTIS engine (Diagnosis, Repair, Semantic, Escalation).
+│   ├── mantis_engine.py               # Closed-loop 4-agent MAFAT engine (Diagnosis, Repair, Semantic, Escalation).
 │   ├── failure_injector.py            # Selenium/Java locator mutation injector (10 By.* / @FindBy patterns).
 │   ├── repair_engine.py               # Classical single-loop "Repair-and-Rerun" baseline (RQ1).
 │   ├── security_audit.py              # Static SAST & flakiness smell detector (RQ3).
@@ -28,14 +28,14 @@ Organized according to ACM/IEEE software engineering reproducibility standards:
 │   └── repositories_70.yaml           # Complete catalog of 70 Selenium/Java repos (15 roots + 55 variants).
 │
 ├── data/
-│   └── empirical_results.json         # Consolidated MANTIS & RQ3 findings across all 70 repos and 4 LLMs.
+│   ├── empirical_results.json         # Consolidated MAFAT & RQ3 findings across all 70 repos and 4 LLMs.
 │   ├── (generated) database.sqlite    # Rebuilt via `scripts/build_database_and_zip.py`.
 │   ├── (generated) summary_by_model.csv
 │   └── (generated) summary_by_category.csv
 │
 ├── templates/
 │   ├── llm_repair_prompt.json         # Structured Repair Execution Agent prompt template, schema, & examples.
-│   └── evaluation_report_template.md  # Academic evaluation reporting template (RQ1–RQ3 + MANTIS).
+│   └── evaluation_report_template.md  # Academic evaluation reporting template (RQ1–RQ3 + MAFAT).
 │
 ├── scripts/
 │   ├── run_mantis_eval.py             # Multi-LLM experiment runner (Gemini, Claude, GPT-4o, Llama 3.1).
@@ -89,7 +89,7 @@ pip install -e .
 ## 4. Verification, Database Build & Execution Commands
 
 ### 4.1. Build the SQLite Database, CSV Summaries & ZIP Archive
-Run the standard-library builder script to materialize `data/database.sqlite`, export CSV tables, and generate a shareable `mantis-experiment-package.zip` next to `2-Experiment/`:
+Run the standard-library builder script to materialize `data/database.sqlite`, export CSV tables, and generate a shareable `mafat-experiment-package.zip` next to `2-Experiment/`:
 
 ```bash
 python scripts/build_database_and_zip.py --zip
@@ -105,7 +105,7 @@ python scripts/build_database_and_zip.py `
 ```
 
 ### 4.2. Run the Complete Pytest Suite
-Verify the 70-repository catalog, empirical JSON data, MANTIS multi-agent diagnosis/validation/escalation logic, failure injector, SAST auditor, prompt schema, and SQLite database builder:
+Verify the 70-repository catalog, empirical JSON data, MAFAT multi-agent diagnosis/validation/escalation logic, failure injector, SAST auditor, prompt schema, and SQLite database builder:
 
 ```bash
 pytest -v tests/test_mantis.py
@@ -125,7 +125,7 @@ Evals: 280
 Audit: 9
 ```
 
-### 4.4. Run Full Multi-LLM MANTIS Evaluation Against the 70-Repo Corpus
+### 4.4. Run Full Multi-LLM MAFAT Evaluation Against the 70-Repo Corpus
 ```powershell
 python scripts/run_mantis_eval.py --dataset-dir "C:\2-Haluk\2200-AKADEMIK-MAKALELER\52-ATR-AI\dataset" --output-dir results --seed 42
 ```
@@ -160,9 +160,9 @@ print("Escalated:", esc, "| Risk:", risk)
 
 ---
 
-## 5. MANTIS Multi-Agent Architecture
+## 5. MAFAT Multi-Agent Architecture
 
-MANTIS operationalizes the **Autonomous Test Maintenance and Evolution (ATME)** lifecycle through four core principles:
+**MAFAT (Multi-Agent Framework for Autonomous Test Maintenance and Evolution)** operationalizes autonomous test maintenance through four core design principles:
 1. **Lifecycle-Oriented Maintenance**: Continuous closed-loop maintenance rather than one-off patching.
 2. **Verification-Driven Repair**: Enforces semantic correctness and assertion integrity before acceptance.
 3. **Failure-Type-Aware Adaptation**: Distinguishes six failure classes (`Locator Drift`, `Timing Instability`, `Assertion Drift`, `Workflow Evolution`, `Dependency Evolution`, `Environment-Specific Failure`).
@@ -172,7 +172,7 @@ MANTIS operationalizes the **Autonomous Test Maintenance and Evolution (ATME)** 
 
 ## 6. Empirical Results Summary (70-Repository Corpus)
 
-Across the 70-repository corpus (`dataset/repositories_70.yaml`), MANTIS diagnosed **7 active broken modules** across diverse architectural variants (`POM`, `ModernSel4`, `BDD`, `DataDriven`, `Enterprise`, `Hybrid`) and evaluated four LLMs:
+Across the 70-repository corpus (`dataset/repositories_70.yaml`), MAFAT diagnosed **7 active broken modules** across diverse architectural variants (`POM`, `ModernSel4`, `BDD`, `DataDriven`, `Enterprise`, `Hybrid`) and evaluated four LLMs:
 
 | Model | Diagnosed Failures | Syntactic Pass | Semantic Rejections | Escalated to Human | Fully Autonomous Success | Primary Escalation Trigger |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
