@@ -1,0 +1,8 @@
+category,repo_count,root_count,variant_count,total_java_files,total_loc,total_test_cases
+POM,21,13,8,0,0,0
+ModernSel4,10,2,8,0,0,0
+BDD,8,0,8,0,0,0
+DataDriven,8,0,8,0,0,0
+Enterprise,8,0,8,0,0,0
+Fluent,8,0,8,0,0,0
+Hybrid,7,0,7,0,0,0

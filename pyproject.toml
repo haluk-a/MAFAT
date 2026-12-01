@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mantis-atr-experiment"
+version = "1.0.0"
+description = "ACM/IEEE Replication Package for MANTIS: Multi-Agent Autonomous Test Intelligence System across 70 Selenium/Java Repositories"
+readme = "README.md"
+authors = [
+    { name = "Haluk Altunel", email = "altunel@bilkent.edu.tr" }
+]
+requires-python = ">=3.10"
+keywords = [
+    "software-engineering",
+    "automated-test-repair",
+    "multi-agent-systems",
+    "selenium",
+    "large-language-models",
+    "semantic-validation"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = [
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "pytest>=7.3.0",
+    "pyyaml>=6.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest-cov>=4.0.0",
+    "ruff>=0.1.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["mantis*"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --strict-markers"

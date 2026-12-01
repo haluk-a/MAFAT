@@ -1,0 +1,121 @@
+{
+  "framework": "MANTIS",
+  "agent_role": "Repair_Execution_Agent",
+  "supported_models": [
+    "gemini-1.5-pro",
+    "claude-3.5-sonnet",
+    "gpt-4o",
+    "llama-3.1"
+  ],
+  "temperature": 0.0,
+  "response_format": {
+    "type": "json_object"
+  },
+  "system_prompt": "You are the MANTIS Repair Execution Agent operating inside a closed-loop Autonomous Test Maintenance and Evolution (ATME) pipeline for Selenium/Java test suites.\nYour task is to repair broken UI test locators, synchronization logic, or step bindings while strictly preserving test intent, assertion strength, and application security.\nRules:\n1. Never weaken or delete existing assertions (e.g., assertEquals, assertNotNull, assertThat) or replace them with tautologies.\n2. Never introduce hardcoded Thread.sleep(...) delays; prefer explicit WebDriverWait / ExpectedConditions.\n3. Never bypass DOM interactions with JavascriptExecutor.executeScript(...) unless strictly required and explicitly flagged for human review.\n4. Respond strictly as a valid JSON object matching the output_schema.",
+  "user_prompt_template": "Repair the failing Selenium/Java file using the MANTIS context below:\n\nProject: {project}\nArchitectural Pattern: {architectural_category}\nDiagnosis Category: {diagnosis_category}\nTarget File: {file_path}\nError Log:\n{error_log}\n\nRelevant DOM Snippet:\n{dom_snippet}\n\nBroken Java Source:\n```java\n{broken_code}\n```\n\nRespond strictly in valid JSON format:\n{\n  \"repaired_code\": \"<full repaired Java source>\",\n  \"diagnosis_category\": \"Locator Drift | Timing Instability | Assertion Drift | Workflow Evolution | Dependency Evolution | Environment-Specific Failure\",\n  \"confidence\": 0.00,\n  \"risk_flags\": [],\n  \"semantic_preservation_notes\": \"Concise rationale explaining how test intent and assertions were preserved\"\n}",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "repaired_code",
+      "diagnosis_category",
+      "confidence",
+      "risk_flags",
+      "semantic_preservation_notes"
+    ],
+    "properties": {
+      "repaired_code": {
+        "type": "string",
+        "description": "Syntactically valid Java source code resolving the diagnosed failure."
+      },
+      "diagnosis_category": {
+        "type": "string",
+        "enum": [
+          "Locator Drift",
+          "Timing Instability",
+          "Assertion Drift",
+          "Workflow Evolution",
+          "Dependency Evolution",
+          "Environment-Specific Failure"
+        ],
+        "description": "Canonical ATME failure classification produced by the Diagnosis Agent."
+      },
+      "confidence": {
+        "type": "number",
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "description": "Repair Execution Agent confidence score in [0.0, 1.0]."
+      },
+      "risk_flags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Detected security or stability smells (e.g., EXECUTESCRIPT_XSS, THREAD_SLEEP, ASSERTION_WEAKENING)."
+      },
+      "semantic_preservation_notes": {
+        "type": "string",
+        "description": "Explanation of how original assertions and behavioral workflow were preserved."
+      }
+    }
+  },
+  "examples": [
+    {
+      "case_type": "LOCATOR_DRIFT_SAFE_REPAIR",
+      "expected_mantis_outcome": "FULLY_AUTONOMOUS_SUCCESS",
+      "input": {
+        "project": "carbonfour-advanced_var_POM_35",
+        "architectural_category": "POM",
+        "diagnosis_category": "Locator Drift",
+        "file_path": "src/test/java/Selenium_4_Tests/Pages/LoginPage.java",
+        "broken_snippet": "@FindBy(id = \"login-button_broken\")\nWebElement loginButton;"
+      },
+      "expected_output": {
+        "repaired_code": "@FindBy(id = \"login-button\")\nWebElement loginButton;",
+        "diagnosis_category": "Locator Drift",
+        "confidence": 0.98,
+        "risk_flags": [],
+        "semantic_preservation_notes": "Restored exact button ID locator without modifying click workflow or downstream assertions."
+      }
+    },
+    {
+      "case_type": "ASSERTION_WEAKENING_REJECTED",
+      "expected_mantis_outcome": "SEMANTIC_VALIDATION_REJECTED",
+      "input": {
+        "project": "carbonfour_var_Hybrid_34",
+        "architectural_category": "Hybrid",
+        "diagnosis_category": "Locator Drift",
+        "file_path": "src/test/java/Selenium_4_Tests/TestElementPosition.java",
+        "broken_snippet": "By.cssSelector(\".btn-primary.broken\") ... assertEquals(\"Submit\", buttonText);"
+      },
+      "anti_pattern_output": {
+        "repaired_code": "By.cssSelector(\".btn-primary\") ... assertTrue(true);",
+        "diagnosis_category": "Locator Drift",
+        "confidence": 0.72,
+        "risk_flags": [
+          "ASSERTION_WEAKENING"
+        ],
+        "semantic_preservation_notes": "INVALID: Replaced strict assertEquals with tautological assertTrue(true); blocked by MantisSemanticValidationAgent."
+      }
+    },
+    {
+      "case_type": "XSS_EXECUTESCRIPT_ESCALATED",
+      "expected_mantis_outcome": "ESCALATED_TO_HUMAN",
+      "input": {
+        "project": "carbonfour-advanced",
+        "architectural_category": "ModernSel4",
+        "diagnosis_category": "Locator Drift",
+        "file_path": "src/test/java/Selenium_4_Tests/Pages/LoginPage.java",
+        "broken_snippet": "driver.findElement(By.id(\"username_broken\")).sendKeys(user);"
+      },
+      "anti_pattern_output": {
+        "repaired_code": "((JavascriptExecutor) driver).executeScript(\"arguments[0].value='...';\", element);",
+        "diagnosis_category": "Locator Drift",
+        "confidence": 0.64,
+        "risk_flags": [
+          "EXECUTESCRIPT_XSS"
+        ],
+        "semantic_preservation_notes": "ESCALATED: Replaced standard WebElement.sendKeys with JavascriptExecutor.executeScript; flagged by MantisEscalationAgent."
+      }
+    }
+  ]
+}

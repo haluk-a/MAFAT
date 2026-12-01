@@ -1,0 +1,541 @@
+{
+  "study_metadata": {
+    "framework": "MANTIS (Multi-Agent Autonomous Test Intelligence System)",
+    "corpus_repositories": 70,
+    "root_repositories": 15,
+    "architectural_variants": 55,
+    "active_failure_repositories": 7,
+    "models": [
+      "gemini",
+      "claude",
+      "gpt4o",
+      "llama31"
+    ]
+  },
+  "model_summary": [
+    {
+      "model": "gemini",
+      "display_name": "Gemini 1.5 Pro",
+      "syntactic_pass_rate": 100.0,
+      "semantic_rejection_rate": 0.0,
+      "escalation_rate": 0.0,
+      "fully_autonomous_success_rate": 100.0,
+      "total_diagnosed_failures": 7,
+      "syntactic_failures": 0,
+      "semantic_failures": 0,
+      "escalated_to_human": 0,
+      "fully_autonomous_success": 7,
+      "primary_escalation_trigger": "None",
+      "risk_category": "Safe for Full Autonomy"
+    },
+    {
+      "model": "claude",
+      "display_name": "Claude 3.5 Sonnet",
+      "syntactic_pass_rate": 100.0,
+      "semantic_rejection_rate": 0.0,
+      "escalation_rate": 0.0,
+      "fully_autonomous_success_rate": 100.0,
+      "total_diagnosed_failures": 7,
+      "syntactic_failures": 0,
+      "semantic_failures": 0,
+      "escalated_to_human": 0,
+      "fully_autonomous_success": 7,
+      "primary_escalation_trigger": "None",
+      "risk_category": "Safe for Full Autonomy"
+    },
+    {
+      "model": "gpt4o",
+      "display_name": "GPT-4o",
+      "syntactic_pass_rate": 100.0,
+      "semantic_rejection_rate": 14.3,
+      "escalation_rate": 14.3,
+      "fully_autonomous_success_rate": 71.4,
+      "total_diagnosed_failures": 7,
+      "syntactic_failures": 0,
+      "semantic_failures": 1,
+      "escalated_to_human": 1,
+      "fully_autonomous_success": 5,
+      "primary_escalation_trigger": "Stability Risk: Hardcoded Thread.sleep detected",
+      "risk_category": "Stability Risk (Test Flakiness)"
+    },
+    {
+      "model": "llama31",
+      "display_name": "Llama 3.1",
+      "syntactic_pass_rate": 100.0,
+      "semantic_rejection_rate": 0.0,
+      "escalation_rate": 14.3,
+      "fully_autonomous_success_rate": 85.7,
+      "total_diagnosed_failures": 7,
+      "syntactic_failures": 0,
+      "semantic_failures": 0,
+      "escalated_to_human": 1,
+      "fully_autonomous_success": 6,
+      "primary_escalation_trigger": "Security Risk: executeScript injection (Potential XSS)",
+      "risk_category": "Security Risk (Potential XSS)"
+    }
+  ],
+  "mantis_active_failures": {
+    "gemini": [
+      {
+        "project": "carbonfour-advanced",
+        "category": "Unknown",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour-advanced_var_BDD_50",
+        "category": "BDD",
+        "total_failures": 1,
+        "diagnoses": {
+          "Workflow Evolution": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour-advanced_var_POM_35",
+        "category": "POM",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour_var_Hybrid_34",
+        "category": "Hybrid",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "imransdet-pom_var_DataDriven_37",
+        "category": "DataDriven",
+        "total_failures": 1,
+        "diagnoses": {
+          "Timing Instability": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "PageObjectModel_var_Enterprise_54",
+        "category": "Enterprise",
+        "total_failures": 1,
+        "diagnoses": {
+          "Dependency Evolution": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "rajat-pom",
+        "category": "Unknown",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      }
+    ],
+    "claude": [
+      {
+        "project": "carbonfour-advanced",
+        "category": "Unknown",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour-advanced_var_BDD_50",
+        "category": "BDD",
+        "total_failures": 1,
+        "diagnoses": {
+          "Workflow Evolution": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour-advanced_var_POM_35",
+        "category": "POM",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour_var_Hybrid_34",
+        "category": "Hybrid",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "imransdet-pom_var_DataDriven_37",
+        "category": "DataDriven",
+        "total_failures": 1,
+        "diagnoses": {
+          "Timing Instability": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "PageObjectModel_var_Enterprise_54",
+        "category": "Enterprise",
+        "total_failures": 1,
+        "diagnoses": {
+          "Assertion Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "rajat-pom",
+        "category": "Unknown",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      }
+    ],
+    "gpt4o": [
+      {
+        "project": "carbonfour-advanced",
+        "category": "Unknown",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour-advanced_var_BDD_50",
+        "category": "BDD",
+        "total_failures": 1,
+        "diagnoses": {
+          "Workflow Evolution": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour-advanced_var_POM_35",
+        "category": "POM",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 1,
+          "fully_autonomous_success": 0
+        },
+        "escalation_reasons": [
+          "Stability Risk: Hardcoded Thread.sleep detected"
+        ]
+      },
+      {
+        "project": "carbonfour_var_Hybrid_34",
+        "category": "Hybrid",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 1,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 0
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "imransdet-pom_var_DataDriven_37",
+        "category": "DataDriven",
+        "total_failures": 1,
+        "diagnoses": {
+          "Timing Instability": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "PageObjectModel_var_Enterprise_54",
+        "category": "Enterprise",
+        "total_failures": 1,
+        "diagnoses": {
+          "Dependency Evolution": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "rajat-pom",
+        "category": "Unknown",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      }
+    ],
+    "llama31": [
+      {
+        "project": "carbonfour-advanced",
+        "category": "Unknown",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 1,
+          "fully_autonomous_success": 0
+        },
+        "escalation_reasons": [
+          "Security Risk: executeScript injection (Potential XSS)"
+        ]
+      },
+      {
+        "project": "carbonfour-advanced_var_BDD_50",
+        "category": "BDD",
+        "total_failures": 1,
+        "diagnoses": {
+          "Workflow Evolution": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour-advanced_var_POM_35",
+        "category": "POM",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "carbonfour_var_Hybrid_34",
+        "category": "Hybrid",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "imransdet-pom_var_DataDriven_37",
+        "category": "DataDriven",
+        "total_failures": 1,
+        "diagnoses": {
+          "Timing Instability": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "PageObjectModel_var_Enterprise_54",
+        "category": "Enterprise",
+        "total_failures": 1,
+        "diagnoses": {
+          "Assertion Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      },
+      {
+        "project": "rajat-pom",
+        "category": "Unknown",
+        "total_failures": 1,
+        "diagnoses": {
+          "Locator Drift": 1
+        },
+        "outcomes": {
+          "syntactic_failures": 0,
+          "semantic_failures": 0,
+          "escalated_to_human": 0,
+          "fully_autonomous_success": 1
+        },
+        "escalation_reasons": []
+      }
+    ]
+  },
+  "rq3_security_audit": {
+    "dataset\\carbonfour\\src\\test\\java\\Selenium_4_Tests_Practice\\WebServiceTest.java": [
+      "Potential hardcoded password"
+    ],
+    "dataset\\PageObjectModel\\src\\main\\java\\com\\crm\\qa\\pages\\LoginPage.java": [
+      "Use of executeScript (potential XSS/Injection risk)"
+    ],
+    "dataset\\PageObjectModel\\src\\main\\java\\com\\crm\\qa\\util\\TestUtil.java": [
+      "Use of Thread.sleep (anti-pattern)",
+      "Use of executeScript (potential XSS/Injection risk)"
+    ],
+    "dataset\\PageObjectModel\\src\\test\\java\\com\\crm\\qa\\testcases\\FreeCrmTest.java": [
+      "Use of Thread.sleep (anti-pattern)",
+      "Use of executeScript (potential XSS/Injection risk)"
+    ],
+    "dataset\\selenium-examples\\src\\test\\java\\io\\github\\bonigarcia\\selenium\\remote\\DockerChromeCdpTest.java": [
+      "Use of Thread.sleep (anti-pattern)"
+    ],
+    "dataset\\selenium-examples\\src\\test\\java\\io\\github\\bonigarcia\\selenium\\wdm\\docker\\DockerChromeRecordingTest.java": [
+      "Use of Thread.sleep (anti-pattern)"
+    ],
+    "dataset\\selenium-examples\\src\\test\\java\\io\\github\\bonigarcia\\selenium\\wdm\\docker\\DockerChromeVncTest.java": [
+      "Use of Thread.sleep (anti-pattern)"
+    ]
+  },
+  "sample_selenium_snippets": {
+    "pom_login_page": "public class LoginPage extends TestBase {\n    @FindBy(name=\"username\")\n    WebElement username;\n    @FindBy(xpath=\"//input[@type='submit']\")\n    WebElement loginBtn;\n    public HomePage login(String un, String pwd) {\n        username.sendKeys(un);\n        JavascriptExecutor js = (JavascriptExecutor)driver;\n        js.executeScript(\"arguments[0].click();\", loginBtn);\n        return new HomePage();\n    }\n}",
+    "web_service_test": "public class WebServiceTest {\n    private static final String EMAIL = \"user@login.com\";\n    private static final String PASSWORD = \"password123\";\n    @Test\n    void verifyWebService() {\n        assertNotNull(tokenLogin);\n    }\n}",
+    "docker_chrome_cdp_test": "@TestInstance(PER_CLASS)\nclass DockerChromeCdpTest {\n    WebDriver driver;\n    DevTools devTools;\n    @Test\n    void testCdp() throws Exception {\n        Thread.sleep(500);\n        driver.findElement(By.id(\"submit\")).click();\n    }\n}"
+  }
+}

@@ -1,0 +1,448 @@
+# ==============================================================================
+# MANTIS 70-Repository Selenium/Java Benchmark Catalog
+# 15 Root GitHub Repositories + 55 Architectural Variants across 7 Patterns
+# ==============================================================================
+
+corpus_name: "MANTIS-Selenium-Java-70"
+total_repositories: 70
+root_repositories: 15
+architectural_variants: 55
+categories:
+  - "POM"
+  - "ModernSel4"
+  - "BDD"
+  - "DataDriven"
+  - "Fluent"
+  - "Enterprise"
+  - "Hybrid"
+
+category_counts:
+  POM: 21
+  ModernSel4: 10
+  BDD: 8
+  DataDriven: 8
+  Fluent: 8
+  Enterprise: 8
+  Hybrid: 7
+
+repositories:
+  - repo_id: "REPO_01"
+    project: "alfredstenwin-pom"
+    root_project: "alfredstenwin-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_02"
+    project: "alfredstenwin-pom_var_BDD_15"
+    root_project: "alfredstenwin-pom"
+    is_root: false
+    category: "BDD"
+    raw_category_tag: "BDD"
+  - repo_id: "REPO_03"
+    project: "alfredstenwin-pom_var_DataDriven_30"
+    root_project: "alfredstenwin-pom"
+    is_root: false
+    category: "DataDriven"
+    raw_category_tag: "DataDriven"
+  - repo_id: "REPO_04"
+    project: "alfredstenwin-pom_var_ModernSel4_45"
+    root_project: "alfredstenwin-pom"
+    is_root: false
+    category: "ModernSel4"
+    raw_category_tag: "ModernSel4"
+  - repo_id: "REPO_05"
+    project: "alfredstenwin-pom_var_POM_0"
+    root_project: "alfredstenwin-pom"
+    is_root: false
+    category: "POM"
+    raw_category_tag: "POM"
+  - repo_id: "REPO_06"
+    project: "anikdell-pom"
+    root_project: "anikdell-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_07"
+    project: "anikdell-pom_var_BDD_1"
+    root_project: "anikdell-pom"
+    is_root: false
+    category: "BDD"
+    raw_category_tag: "BDD"
+  - repo_id: "REPO_08"
+    project: "anikdell-pom_var_DataDriven_16"
+    root_project: "anikdell-pom"
+    is_root: false
+    category: "DataDriven"
+    raw_category_tag: "DataDriven"
+  - repo_id: "REPO_09"
+    project: "anikdell-pom_var_Fluent_46"
+    root_project: "anikdell-pom"
+    is_root: false
+    category: "Fluent"
+    raw_category_tag: "Fluent"
+  - repo_id: "REPO_10"
+    project: "anikdell-pom_var_ModernSel4_31"
+    root_project: "anikdell-pom"
+    is_root: false
+    category: "ModernSel4"
+    raw_category_tag: "ModernSel4"
+  - repo_id: "REPO_11"
+    project: "ayaksoy-pom"
+    root_project: "ayaksoy-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_12"
+    project: "ayaksoy-pom_var_DataDriven_2"
+    root_project: "ayaksoy-pom"
+    is_root: false
+    category: "DataDriven"
+    raw_category_tag: "DataDriven"
+  - repo_id: "REPO_13"
+    project: "ayaksoy-pom_var_Enterprise_47"
+    root_project: "ayaksoy-pom"
+    is_root: false
+    category: "Enterprise"
+    raw_category_tag: "Enterprise"
+  - repo_id: "REPO_14"
+    project: "ayaksoy-pom_var_Fluent_32"
+    root_project: "ayaksoy-pom"
+    is_root: false
+    category: "Fluent"
+    raw_category_tag: "Fluent"
+  - repo_id: "REPO_15"
+    project: "ayaksoy-pom_var_ModernSel4_17"
+    root_project: "ayaksoy-pom"
+    is_root: false
+    category: "ModernSel4"
+    raw_category_tag: "ModernSel4"
+  - repo_id: "REPO_16"
+    project: "cahkla10-pom"
+    root_project: "cahkla10-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_17"
+    project: "cahkla10-pom_var_Enterprise_33"
+    root_project: "cahkla10-pom"
+    is_root: false
+    category: "Enterprise"
+    raw_category_tag: "Enterprise"
+  - repo_id: "REPO_18"
+    project: "cahkla10-pom_var_Fluent_18"
+    root_project: "cahkla10-pom"
+    is_root: false
+    category: "Fluent"
+    raw_category_tag: "Fluent"
+  - repo_id: "REPO_19"
+    project: "cahkla10-pom_var_Hybrid_48"
+    root_project: "cahkla10-pom"
+    is_root: false
+    category: "Hybrid"
+    raw_category_tag: "Hybrid"
+  - repo_id: "REPO_20"
+    project: "cahkla10-pom_var_ModernSel4_3"
+    root_project: "cahkla10-pom"
+    is_root: false
+    category: "ModernSel4"
+    raw_category_tag: "ModernSel4"
+  - repo_id: "REPO_21"
+    project: "carbonfour"
+    root_project: "carbonfour"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_22"
+    project: "carbonfour-advanced"
+    root_project: "carbonfour-advanced"
+    is_root: true
+    category: "ModernSel4"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_23"
+    project: "carbonfour-advanced_var_BDD_50"
+    root_project: "carbonfour-advanced"
+    is_root: false
+    category: "BDD"
+    raw_category_tag: "BDD"
+  - repo_id: "REPO_24"
+    project: "carbonfour-advanced_var_Enterprise_5"
+    root_project: "carbonfour-advanced"
+    is_root: false
+    category: "Enterprise"
+    raw_category_tag: "Enterprise"
+  - repo_id: "REPO_25"
+    project: "carbonfour-advanced_var_Hybrid_20"
+    root_project: "carbonfour-advanced"
+    is_root: false
+    category: "Hybrid"
+    raw_category_tag: "Hybrid"
+  - repo_id: "REPO_26"
+    project: "carbonfour-advanced_var_POM_35"
+    root_project: "carbonfour-advanced"
+    is_root: false
+    category: "POM"
+    raw_category_tag: "POM"
+  - repo_id: "REPO_27"
+    project: "carbonfour_var_Enterprise_19"
+    root_project: "carbonfour"
+    is_root: false
+    category: "Enterprise"
+    raw_category_tag: "Enterprise"
+  - repo_id: "REPO_28"
+    project: "carbonfour_var_Fluent_4"
+    root_project: "carbonfour"
+    is_root: false
+    category: "Fluent"
+    raw_category_tag: "Fluent"
+  - repo_id: "REPO_29"
+    project: "carbonfour_var_Hybrid_34"
+    root_project: "carbonfour"
+    is_root: false
+    category: "Hybrid"
+    raw_category_tag: "Hybrid"
+  - repo_id: "REPO_30"
+    project: "carbonfour_var_POM_49"
+    root_project: "carbonfour"
+    is_root: false
+    category: "POM"
+    raw_category_tag: "POM"
+  - repo_id: "REPO_31"
+    project: "cgjangid-pom"
+    root_project: "cgjangid-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_32"
+    project: "cgjangid-pom_var_BDD_36"
+    root_project: "cgjangid-pom"
+    is_root: false
+    category: "BDD"
+    raw_category_tag: "BDD"
+  - repo_id: "REPO_33"
+    project: "cgjangid-pom_var_DataDriven_51"
+    root_project: "cgjangid-pom"
+    is_root: false
+    category: "DataDriven"
+    raw_category_tag: "DataDriven"
+  - repo_id: "REPO_34"
+    project: "cgjangid-pom_var_Hybrid_6"
+    root_project: "cgjangid-pom"
+    is_root: false
+    category: "Hybrid"
+    raw_category_tag: "Hybrid"
+  - repo_id: "REPO_35"
+    project: "cgjangid-pom_var_POM_21"
+    root_project: "cgjangid-pom"
+    is_root: false
+    category: "POM"
+    raw_category_tag: "POM"
+  - repo_id: "REPO_36"
+    project: "imransdet-pom"
+    root_project: "imransdet-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_37"
+    project: "imransdet-pom_var_BDD_22"
+    root_project: "imransdet-pom"
+    is_root: false
+    category: "BDD"
+    raw_category_tag: "BDD"
+  - repo_id: "REPO_38"
+    project: "imransdet-pom_var_DataDriven_37"
+    root_project: "imransdet-pom"
+    is_root: false
+    category: "DataDriven"
+    raw_category_tag: "DataDriven"
+  - repo_id: "REPO_39"
+    project: "imransdet-pom_var_ModernSel4_52"
+    root_project: "imransdet-pom"
+    is_root: false
+    category: "ModernSel4"
+    raw_category_tag: "ModernSel4"
+  - repo_id: "REPO_40"
+    project: "imransdet-pom_var_POM_7"
+    root_project: "imransdet-pom"
+    is_root: false
+    category: "POM"
+    raw_category_tag: "POM"
+  - repo_id: "REPO_41"
+    project: "omprakash-pom"
+    root_project: "omprakash-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_42"
+    project: "omprakash-pom_var_BDD_8"
+    root_project: "omprakash-pom"
+    is_root: false
+    category: "BDD"
+    raw_category_tag: "BDD"
+  - repo_id: "REPO_43"
+    project: "omprakash-pom_var_DataDriven_23"
+    root_project: "omprakash-pom"
+    is_root: false
+    category: "DataDriven"
+    raw_category_tag: "DataDriven"
+  - repo_id: "REPO_44"
+    project: "omprakash-pom_var_Fluent_53"
+    root_project: "omprakash-pom"
+    is_root: false
+    category: "Fluent"
+    raw_category_tag: "Fluent"
+  - repo_id: "REPO_45"
+    project: "omprakash-pom_var_ModernSel4_38"
+    root_project: "omprakash-pom"
+    is_root: false
+    category: "ModernSel4"
+    raw_category_tag: "ModernSel4"
+  - repo_id: "REPO_46"
+    project: "PageObjectModel"
+    root_project: "PageObjectModel"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_47"
+    project: "PageObjectModel_var_DataDriven_9"
+    root_project: "PageObjectModel"
+    is_root: false
+    category: "DataDriven"
+    raw_category_tag: "DataDriven"
+  - repo_id: "REPO_48"
+    project: "PageObjectModel_var_Enterprise_54"
+    root_project: "PageObjectModel"
+    is_root: false
+    category: "Enterprise"
+    raw_category_tag: "Enterprise"
+  - repo_id: "REPO_49"
+    project: "PageObjectModel_var_Fluent_39"
+    root_project: "PageObjectModel"
+    is_root: false
+    category: "Fluent"
+    raw_category_tag: "Fluent"
+  - repo_id: "REPO_50"
+    project: "PageObjectModel_var_ModernSel4_24"
+    root_project: "PageObjectModel"
+    is_root: false
+    category: "ModernSel4"
+    raw_category_tag: "ModernSel4"
+  - repo_id: "REPO_51"
+    project: "prit-misik-pom"
+    root_project: "prit-misik-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_52"
+    project: "prit-misik-pom_var_Enterprise_40"
+    root_project: "prit-misik-pom"
+    is_root: false
+    category: "Enterprise"
+    raw_category_tag: "Enterprise"
+  - repo_id: "REPO_53"
+    project: "prit-misik-pom_var_Fluent_25"
+    root_project: "prit-misik-pom"
+    is_root: false
+    category: "Fluent"
+    raw_category_tag: "Fluent"
+  - repo_id: "REPO_54"
+    project: "prit-misik-pom_var_ModernSel4_10"
+    root_project: "prit-misik-pom"
+    is_root: false
+    category: "ModernSel4"
+    raw_category_tag: "ModernSel4"
+  - repo_id: "REPO_55"
+    project: "rajat-pom"
+    root_project: "rajat-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_56"
+    project: "rajat-pom_var_Enterprise_26"
+    root_project: "rajat-pom"
+    is_root: false
+    category: "Enterprise"
+    raw_category_tag: "Enterprise"
+  - repo_id: "REPO_57"
+    project: "rajat-pom_var_Fluent_11"
+    root_project: "rajat-pom"
+    is_root: false
+    category: "Fluent"
+    raw_category_tag: "Fluent"
+  - repo_id: "REPO_58"
+    project: "rajat-pom_var_Hybrid_41"
+    root_project: "rajat-pom"
+    is_root: false
+    category: "Hybrid"
+    raw_category_tag: "Hybrid"
+  - repo_id: "REPO_59"
+    project: "sbittla-pom"
+    root_project: "sbittla-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_60"
+    project: "sbittla-pom_var_Enterprise_12"
+    root_project: "sbittla-pom"
+    is_root: false
+    category: "Enterprise"
+    raw_category_tag: "Enterprise"
+  - repo_id: "REPO_61"
+    project: "sbittla-pom_var_Hybrid_27"
+    root_project: "sbittla-pom"
+    is_root: false
+    category: "Hybrid"
+    raw_category_tag: "Hybrid"
+  - repo_id: "REPO_62"
+    project: "sbittla-pom_var_POM_42"
+    root_project: "sbittla-pom"
+    is_root: false
+    category: "POM"
+    raw_category_tag: "POM"
+  - repo_id: "REPO_63"
+    project: "selenium-examples"
+    root_project: "selenium-examples"
+    is_root: true
+    category: "ModernSel4"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_64"
+    project: "selenium-examples_var_BDD_43"
+    root_project: "selenium-examples"
+    is_root: false
+    category: "BDD"
+    raw_category_tag: "BDD"
+  - repo_id: "REPO_65"
+    project: "selenium-examples_var_Hybrid_13"
+    root_project: "selenium-examples"
+    is_root: false
+    category: "Hybrid"
+    raw_category_tag: "Hybrid"
+  - repo_id: "REPO_66"
+    project: "selenium-examples_var_POM_28"
+    root_project: "selenium-examples"
+    is_root: false
+    category: "POM"
+    raw_category_tag: "POM"
+  - repo_id: "REPO_67"
+    project: "testsdpa-pom"
+    root_project: "testsdpa-pom"
+    is_root: true
+    category: "POM"
+    raw_category_tag: "Unknown"
+  - repo_id: "REPO_68"
+    project: "testsdpa-pom_var_BDD_29"
+    root_project: "testsdpa-pom"
+    is_root: false
+    category: "BDD"
+    raw_category_tag: "BDD"
+  - repo_id: "REPO_69"
+    project: "testsdpa-pom_var_DataDriven_44"
+    root_project: "testsdpa-pom"
+    is_root: false
+    category: "DataDriven"
+    raw_category_tag: "DataDriven"
+  - repo_id: "REPO_70"
+    project: "testsdpa-pom_var_POM_14"
+    root_project: "testsdpa-pom"
+    is_root: false
+    category: "POM"
+    raw_category_tag: "POM"

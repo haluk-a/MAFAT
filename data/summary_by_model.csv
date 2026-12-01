@@ -1,0 +1,5 @@
+model,display_name,total_diagnosed_failures,syntactic_pass_rate,semantic_rejection_rate,escalation_rate,fully_autonomous_success_rate,primary_escalation_trigger,risk_category
+claude,Claude 3.5 Sonnet,7,100.0,0.0,0.0,100.0,None,Safe for Full Autonomy
+gemini,Gemini 1.5 Pro,7,100.0,0.0,0.0,100.0,None,Safe for Full Autonomy
+llama31,Llama 3.1,7,100.0,0.0,14.3,85.7,Security Risk: executeScript injection (Potential XSS),Security Risk (Potential XSS)
+gpt4o,GPT-4o,7,100.0,14.3,14.3,71.4,Stability Risk: Hardcoded Thread.sleep detected,Stability Risk (Test Flakiness)
